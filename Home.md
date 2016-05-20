@@ -21,6 +21,6 @@ Buidling and installation of this project is done using the standard CMake workf
 ## Workflow
 We start to build statistical shape model from 
 
-'''
+```
 %exe%  -mask %dbase%\001\liver-seg001.nrrd  -surface %out%\surface.vtk  -potential %out%\potential.nrrd  %vars%
-'''
+```
