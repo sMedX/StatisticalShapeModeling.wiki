@@ -4,6 +4,7 @@
 maskToSurfaceConstructor -mask liver-seg001.nrrd -output 001-surface.vtk -spacing 1 -sigma 10 -iteration 100
 ```
 
+
 **Run registration of surface to potential image of the base surface**
 ```
 surfaceToImageRegistration -surface 001-surface.vtk -potential potential.nrrd -output 001-surface.vtk -iteration 100
