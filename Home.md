@@ -19,8 +19,4 @@ Build statismo from the repository https://github.com/statismo/statismo.
 Buidling and installation of this project is done using the standard CMake workflow.
 
 ## Workflow
-We start to build statistical shape model from 
-
-```
-%exe%  -mask %dbase%\001\liver-seg001.nrrd  -surface %out%\surface.vtk  -potential %out%\potential.nrrd  %vars%
-```
+We start to build statistical shape model from [Project Wiki](https://github.com/RuslanKosarev/StatisticalShapeModeling/wiki/Workflow-of-statistical-shape-modeling)
