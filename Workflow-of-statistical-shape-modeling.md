@@ -1,4 +1,5 @@
 
+###Extract surface from 3D mask images of the livers
 ```
 %exe%  -mask %dbase%\001\liver-seg001.nrrd  -surface %out%\surface.vtk  -potential %out%\potential.nrrd  %vars%
 ```
