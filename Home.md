@@ -19,4 +19,4 @@ Build statismo from the repository https://github.com/statismo/statismo.
 Buidling and installation of this project is done using the standard CMake workflow.
 
 ## Workflow
-We start to build statistical shape model from [workflow of statistical shape modeling](https://github.com/RuslanKosarev/StatisticalShapeModeling/wiki/Workflow-of-statistical-shape-modeling)
+To build statistical shape model, follow the instructions of [workflow of statistical shape modeling](https://github.com/RuslanKosarev/StatisticalShapeModeling/wiki/Workflow-of-statistical-shape-modeling)
