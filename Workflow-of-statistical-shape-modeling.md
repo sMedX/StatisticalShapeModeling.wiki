@@ -10,11 +10,9 @@ surfaceToImageRegistration -surface 001-surface.vtk -potential potential.nrrd -o
 ```
 
 **Build Gaussian process model of the base surface**
-
 ```
 statismo-build-gp-model -r surface.vtk -o gpmodel.h5 -k gaussian -s 50 -p 50 -n 100
 ```
-
 
 
 **Gaussian process model to surface registration**
