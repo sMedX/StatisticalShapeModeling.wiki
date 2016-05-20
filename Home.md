@@ -1,6 +1,6 @@
 ## Statistical Shape Modeling.
 
-Statistical shape modeling is framework for statistical shape modeling with Statismo.
+Statistical shape modeling is framework for statistical shape modeling with Statismo. This framework contains step-by-step examples that illustrate how statismo can be used to build statistical shape models.
 
 ## Installation
 Build Statismo 
