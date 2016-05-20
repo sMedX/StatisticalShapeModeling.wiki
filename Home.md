@@ -8,11 +8,11 @@ Database of the segmentation of the liver competition 2007 (SLIVER07). The goal 
 
 www.sliver07.org
 
-**3D-IRCADb** 
+**3D-IRCADb-01** 
 
 The 3D Image Reconstruction for Comparison of Algorithm Database is a database including several sets of anonymized medical images of patients and the manual segmentation of the various structures of interest performed by clinical experts.
 
-www.ircad.fr/research/computer/ 
+www.ircad.fr/research/3d-ircadb-01/
 
 ## Installation
 Build statismo from the repository https://github.com/statismo/statismo.
@@ -20,3 +20,7 @@ Buidling and installation of this project is done using the standard CMake workf
 
 ## Workflow
 We start to build statistical shape model from 
+
+'''
+%exe%  -mask %dbase%\001\liver-seg001.nrrd  -surface %out%\surface.vtk  -potential %out%\potential.nrrd  %vars%
+'''
