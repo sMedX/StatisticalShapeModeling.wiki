@@ -1,3 +1,7 @@
+**Select relevant example of the shape and extract base surface and potential**
+```
+maskToSurfaceConstructor -mask liver-seg001.nrrd -output surface.vtk -potential potential.nrrd -spacing 1 -sigma 10 -iteration 100
+```
 
 **Extract surfaces from 3D images of target segmentations**
 ```
