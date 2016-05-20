@@ -7,6 +7,10 @@ Database of the segmentation of the liver competition 2007 (SLIVER07). The goal 
 
 www.sliver07.org
 
+###3D-IRCADb
+The 3D Image Reconstruction for Comparison of Algorithm Database is a database including several sets of anonymized medical images of patients and the manual segmentation of the various structures of interest performed by clinical experts.
+http://www.ircad.fr/research/computer/
+
 ## Installation
 Build statismo from the repository
 https://github.com/statismo/statismo
