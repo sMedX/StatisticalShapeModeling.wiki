@@ -1,12 +1,12 @@
 
-###Extract surface from 3D mask images of the livers
+###Extract surfaces from 3D images of target segmentations
 ```
-%exe%  -mask %dbase%\001\liver-seg001.nrrd  -surface %out%\surface.vtk  -potential %out%\potential.nrrd  %vars%
+maskToSurfaceConstructor  -mask liver-seg001.nrrd  -output 001-surface.vtk  -spacing 1  -sigma 10  -iteration 100
 ```
 
-##Surface to image registration
+##Run registration of surface to potential image of the base surface
 ```
-%exe%  -surface %inp%\001-surface.vtk  -potential %inp%\potential.nrrd  -output %out%\001-surface-moved.vtk  %report%  %vars%
+surfaceToImageRegistration -surface 001-surface.vtk  -potential potential.nrrd  -output 001-surface.vtk -iterations 100
 ```
 
 ##Gaussian process model to surface registration
