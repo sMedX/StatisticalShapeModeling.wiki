@@ -22,5 +22,5 @@ Buidling and installation of this project is done using the standard CMake workf
 To build statistical shape model, follow the instructions presented at [workflow of statistical shape modeling](https://github.com/RuslanKosarev/StatisticalShapeModeling/wiki/Workflow-of-statistical-shape-modeling).
 
 
-##
-For visualization model, use the [statismo viewer](https://github.com/statismo/statismo/wiki/Statismo%20Viewer)
+## Stattismo Viewer
+For visualization of statistical shape models, use the [statismo viewer](https://github.com/statismo/statismo/wiki/Statismo%20Viewer)
