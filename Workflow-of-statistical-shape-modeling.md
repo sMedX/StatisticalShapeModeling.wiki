@@ -29,3 +29,8 @@ shapeModelToSurfaceRegistration -model gpmodel.h5 -surface 001-surface.vtk -outp
 ```
 statismo-build-shape-model -p GPA -l sliver07.txt -o pcamodel.h5
 ```
+
+**Pefrorm cross validation test**
+```
+crossValidationTest  -list sliver07.txt -report report-cv.csv
+```
