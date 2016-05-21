@@ -20,7 +20,7 @@ maskToSurfaceConstructor -mask liver-seg001.nrrd -output 001-surface.vtk -spacin
 surfaceToImageRegistration -surface 001-surface.vtk -potential potential.nrrd -output 001-surface.vtk -iteration 100
 ```
 
-**Run regiostration of the Gaussian process model to each surface of the database**
+**Registration of the Gaussian process model to each surface of the database**
 ```
 shapeModelToSurfaceRegistration -model gpmodel.h5 -surface 001-surface.vtk -output 001-surface-gp.vtk -mscale 3 -iteration 100 -regularization 0.1
 ```
