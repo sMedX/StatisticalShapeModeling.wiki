@@ -15,7 +15,7 @@ Build statismo from the repository https://github.com/statismo/statismo.
 Buidling and installation of this project is done using the standard CMake workflow.
 
 ## Statistical shape modelling
-Statistical shape modelling of the human liver
+[Statistical shape modelling of the human liver.]
 (https://github.com/RuslanKosarev/StatisticalShapeModeling/wiki/Statistical-shape-modelling-of-the-human-liver).
 
 
