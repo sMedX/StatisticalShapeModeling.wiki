@@ -16,10 +16,13 @@ alignmentOfSurfaces -list data.txt  -surface aligned.vtk  -transform 2 -iteratio
 statismo-build-gp-model -r 003-surface-aligned.vtk -o gpmodel.h5 -k gaussian -s 100 -p 30 -n 250
 ```
 
-
 **Registration of the Gaussian process model to each surface of the database**
 ```
-shapeModelToSurfaceRegistration -model gpmodel.h5 -surface 001-surface.vtk -output 001-surface-gp.vtk -mscale 3 -iteration 100 -regularization 0.1
+shapeModelToSurfaceRegistration -model gpmodel.h5 -surface 001-surface-aligned.vtk -output 001-surface-gpaligned.vtk -iteration 500 -regularization 0.1
+shapeModelToSurfaceRegistration -model gpmodel.h5 -surface 002-surface-aligned.vtk -output 001-surface-gpaligned.vtk -iteration 500 -regularization 0.1
+
+shapeModelToSurfaceRegistration -model gpmodel.h5 -surface 020-surface-aligned.vtk -output 001-surface-gpaligned.vtk -iteration 500 -regularization 0.1
+
 ```
 
 **Build statistical shape model of the liver**
