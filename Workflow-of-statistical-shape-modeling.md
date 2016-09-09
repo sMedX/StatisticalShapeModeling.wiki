@@ -1,6 +1,9 @@
 **Select relevant example of the shape, which we will call the base shape, and extract the base surface and potential**
 ```
-maskToSurfaceConstructor -mask liver-seg001.nrrd -output surface.vtk -potential potential.nrrd -spacing 1 -sigma 10 -iteration 100
+labelToSurface -label liver-seg001.nrrd  -surface 001-surface.vtk -spacing 1  -radius 5 -sigma 5 -iteration 100 
+labelToSurface -label liver-seg002.nrrd  -surface 002-surface.vtk -spacing 1  -radius 5 -sigma 5 -iteration 100 
+
+labelToSurface -label liver-seg020.nrrd  -surface 020-surface.vtk -spacing 1  -radius 5 -sigma 5 -iteration 100 
 ```
 
 **Build Gaussian process model of the base surface**
