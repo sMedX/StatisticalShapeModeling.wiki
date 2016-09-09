@@ -18,11 +18,10 @@ statismo-build-gp-model -r 003-surface-aligned.vtk -o gpmodel.h5 -k gaussian -s 
 
 **Registration of the Gaussian process model to each surface of the database**
 ```
-shapeModelToSurfaceRegistration -model gpmodel.h5 -surface 001-surface-aligned.vtk -output 001-surface-gpaligned.vtk -iteration 500 -regularization 0.1
-shapeModelToSurfaceRegistration -model gpmodel.h5 -surface 002-surface-aligned.vtk -output 001-surface-gpaligned.vtk -iteration 500 -regularization 0.1
+shapeModelToSurfaceRegistration -model gpmodel.h5 -surface 001-surface-aligned.vtk -output 001-surface-gpaligned.vtk
+shapeModelToSurfaceRegistration -model gpmodel.h5 -surface 002-surface-aligned.vtk -output 001-surface-gpaligned.vtk
 
-shapeModelToSurfaceRegistration -model gpmodel.h5 -surface 020-surface-aligned.vtk -output 001-surface-gpaligned.vtk -iteration 500 -regularization 0.1
-
+shapeModelToSurfaceRegistration -model gpmodel.h5 -surface 020-surface-aligned.vtk -output 001-surface-gpaligned.vtk
 ```
 
 **Build statistical shape model of the liver**
