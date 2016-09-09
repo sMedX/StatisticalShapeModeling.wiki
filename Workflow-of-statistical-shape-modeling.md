@@ -6,11 +6,10 @@ labelToSurface -label liver-seg002.nrrd  -surface 002-surface.vtk -spacing 1 -ra
 labelToSurface -label liver-seg020.nrrd  -surface 020-surface.vtk -spacing 1 -radius 5 -sigma 5 -iteration 100 
 ```
 
-**Alignment of shapes
+**Alignment of shapes, the file data.txt contains a list of filenames of meshes.**
 ```
 alignmentOfSurfaces -list data.txt  -surface aligned.vtk  -transform 2 -iteration 500
 ```
-The file data.txt contains a list of filenames of meshes.
 
 **Build Gaussian process model of the base surface**
 ```
