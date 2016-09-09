@@ -11,22 +11,11 @@ labelToSurface -label liver-seg020.nrrd  -surface 020-surface.vtk -spacing 1 -ra
 alignmentOfSurfaces -list data.txt  -surface aligned.vtk  -transform 2 -iteration 500
 ```
 
-**Build Gaussian process model for the shape 003-surface-aligned.vtk**
+**Build Gaussian process model for the reference shape 003-surface-aligned.vtk**
 ```
 statismo-build-gp-model -r 003-surface-aligned.vtk -o gpmodel.h5 -k gaussian -s 50 -p 50 -n 100
 ```
 
-
-**Extract surfaces from each 3D images of target segmentations of the database**
-```
-maskToSurfaceConstructor -mask liver-seg001.nrrd -output 001-surface.vtk -spacing 1 -sigma 10 -iteration 100
-```
-
-
-**Run registration of each surface of the database to the potential image**
-```
-surfaceToImageRegistration -surface 001-surface.vtk -potential potential.nrrd -output 001-surface.vtk -iteration 100
-```
 
 **Registration of the Gaussian process model to each surface of the database**
 ```
