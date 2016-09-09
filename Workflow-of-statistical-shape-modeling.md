@@ -13,7 +13,7 @@ alignmentOfSurfaces -list data.txt  -surface aligned.vtk  -transform 2 -iteratio
 
 **Build Gaussian process model for the reference shape 003-surface-aligned.vtk**
 ```
-statismo-build-gp-model -r 003-surface-aligned.vtk -o gpmodel.h5 -k gaussian -s 50 -p 50 -n 100
+statismo-build-gp-model -r 003-surface-aligned.vtk -o gpmodel.h5 -k gaussian -s 100 -p 30 -n 250
 ```
 
 
