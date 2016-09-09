@@ -11,9 +11,9 @@ labelToSurface -label liver-seg020.nrrd  -surface 020-surface.vtk -spacing 1 -ra
 alignmentOfSurfaces -list data.txt  -surface aligned.vtk  -transform 2 -iteration 500
 ```
 
-**Build Gaussian process model of the base surface**
+**Build Gaussian process model for the shape 003-surface-aligned.vtk**
 ```
-statismo-build-gp-model -r surface.vtk -o gpmodel.h5 -k gaussian -s 50 -p 50 -n 100
+statismo-build-gp-model -r 003-surface-aligned.vtk -o gpmodel.h5 -k gaussian -s 50 -p 50 -n 100
 ```
 
 
