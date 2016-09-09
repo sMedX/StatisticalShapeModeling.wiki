@@ -8,7 +8,7 @@ labelToSurface -label liver-seg020.nrrd  -surface 020-surface.vtk -spacing 1 -ra
 
 **Alignment of shapes, the file data.txt contains a list of filenames of meshes.**
 ```
-alignmentOfSurfaces -list data.txt  -surface aligned.vtk  -transform 2 -iteration 500
+alignmentOfSurfaces -list data.txt -surface aligned.vtk
 ```
 
 **Build Gaussian process model for the reference shape 003-surface-aligned.vtk**
@@ -26,10 +26,10 @@ shapeModelToSurfaceRegistration -model gpmodel.h5 -surface 020-surface-aligned.v
 
 **Build statistical shape model of the liver**
 ```
-statismo-build-shape-model -p GPA -l sliver07.txt -o pcamodel.h5
+statismo-build-shape-model -p GPA -l sliver07-gpaligned.txt -o pcamodel.h5
 ```
 
 **Run cross validation test**
 ```
-crossValidationTest  -list sliver07.txt -report report-cv.csv
+crossValidationTest -list sliver07-gpaligned.txt  -report report-cross-validation.csv 
 ```
