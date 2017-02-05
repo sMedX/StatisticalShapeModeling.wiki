@@ -18,10 +18,10 @@ Buidling and installation of this project is done using the standard CMake workf
 [Workflow.]
 (https://github.com/sMedX/StatisticalShapeModeling/wiki/Workflow-to-build-statistical-shape-model)
 
-## Statistical shape modeling
+## Examples
 [Human liver.]
 (https://github.com/RuslanKosarev/StatisticalShapeModeling/wiki/Statistical-shape-modeling-of-the-human-liver)
 
 
-## Statismo Viewer
-For visualization of statistical shape models, use the [statismo viewer](https://github.com/statismo/statismo/wiki/Statismo%20Viewer)
+## Scalismo Viewer
+For visualization of statistical shape models, use the [scalismo viewer](https://github.com/statismo/statismo/wiki/Statismo%20Viewer)
