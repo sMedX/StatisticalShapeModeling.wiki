@@ -3,7 +3,7 @@
 Database of the segmentation of the liver competition 2007 (SLIVER07). The goal of this competition is to compare different algorithms to segment the liver from clinical from contrast-enhanced computed tomography images
 
 **To build a shape model, perform the workflow using the config ini file** 
-
+```
 #=========================================================================
 # An Example of the Configuration INI File
 # Statistical shape modeling
@@ -163,4 +163,4 @@ cvtest.write = 0
 specificity.report = data/report-specificity.csv
 # Number of random shapes to compute specificity
 specificity.samples = 100
-
+```
