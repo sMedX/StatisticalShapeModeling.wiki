@@ -15,10 +15,10 @@ Build statismo from the repository https://github.com/statismo/statismo.
 Buidling and installation of this project is done using the standard CMake workflow.
 
 ## Workflow
-The step-by-step [workflow] (https://github.com/sMedX/StatisticalShapeModeling/wiki/Workflow-to-build-statistical-shape-model) for statistical shape modeling of anatomical structures has been described.
+The step-by-step [workflow](https://github.com/sMedX/StatisticalShapeModeling/wiki/Workflow-to-build-statistical-shape-model) for statistical shape modeling of anatomical structures has been described.
 
 ## Examples
-[Shape model of human liver](https://github.com/sMedX/StatisticalShapeModeling/wiki/Statistical-shape-modeling-of-human-liver)
+[Shape model of human liver](https://github.com/sMedX/StatisticalShapeModeling/wiki/Shape-model-of-human-liver)
 
 ## Scalismo Viewer
 For visualization of statistical shape models, use the [scalismo viewer](https://github.com/statismo/statismo/wiki/Statismo%20Viewer)
