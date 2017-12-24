@@ -2,6 +2,7 @@
 ```
 ssm-extract-surface --config config.ini
 ```
+
 **Align shapes**
 ```
 ssm-align-surfaces --config config.ini
