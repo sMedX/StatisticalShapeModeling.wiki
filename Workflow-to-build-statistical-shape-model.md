@@ -10,7 +10,7 @@ ssm-build-reference --config config.ini
 ### Establish correspondence between shapes using refernce shape
 ssm-establish-correspondence --config config.ini
 
-### Build statistical shape model (PCA-based)
+### Build PCA-based statistical shape model
 ssm-build-shapemodel --config config.ini
 
 ### Perform cross validation test
