@@ -18,8 +18,7 @@ Buidling and installation of this project is done using the standard CMake workf
 The step-by-step [workflow] (https://github.com/sMedX/StatisticalShapeModeling/wiki/Workflow-to-build-statistical-shape-model) for statistical shape modeling of anatomical structures has been described.
 
 ## Examples
-[Human liver.]
-(https://github.com/RuslanKosarev/StatisticalShapeModeling/wiki/Statistical-shape-modeling-of-the-human-liver)
+[Human liver.](https://github.com/RuslanKosarev/StatisticalShapeModeling/wiki/Statistical-shape-modeling-of-the-human-liver)
 
 
 ## Scalismo Viewer
